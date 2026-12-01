@@ -49,6 +49,7 @@ My Habilitation manuscript is available [here](/assets/pdf/HDR.pdf) and the slid
 6. [An aggregation procedure in classification. Applications to adaptivity](/assets/pdf/PresentationPittsburgh2006.pdf)
 7. [General oracle inequalities for ERM, regularized ERM and penalized ERM with applications to High-Dimensional data analysis](/assets/pdf/Princeton-05-12.pdf)
 8. [Learning from MOM's principle](/assets/pdf/lecue_MOM_cirm.pdf)
+9. [The Feature space decomposition method](/assets/pdf/ETH_2026_05.pdf)
 
 ## Awards
 
